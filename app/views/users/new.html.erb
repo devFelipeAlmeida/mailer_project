@@ -1,0 +1,6 @@
+<h1>Cadastro de Usuário</h1>
+<%= form_with model: @user do |f| %>
+  <%= f.label :name %> <%= f.text_field :name %><br>
+  <%= f.label :email %> <%= f.email_field :email %><br>
+  <%= f.submit 'Cadastrar' %>
+<% end %>
